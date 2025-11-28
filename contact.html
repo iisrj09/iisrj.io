@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portofolio — Kontak</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">iis</a>
+      <nav class="nav">
+        <a href="index.html">Beranda</a>
+        <a href="about.html">Tentang</a>
+        <a href="projects.html">Proyek</a>
+        <a href="contact.html">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <section class="contact-grid">
+      <div>
+        <h1>Hubungi Saya</h1>
+        <p>Isi formulir atau kirim email ke: <a href="mailto:email@domain.com">email@domain.com</a></p>
+
+        <form class="contact-form" action="#" method="post">
+          <label>
+            iis
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Pesan
+            <textarea name="message" rows="6" required></textarea>
+          </label>
+          <button class="btn" type="submit">Kirim</button>
+        </form>
+      </div>
+
+      <aside class="contact-info">
+        <h3>Info Kontak</h3>
+        <p>Lokasi: Kota, Negara</p>
+        <p>Telepon: +62 8xx xxx xxxx</p>
+        <p>LinkedIn / GitHub / Resume</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year4"></span> iis</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year4').textContent = new Date().getFullYear();
+  </script>
+</body>
+</
